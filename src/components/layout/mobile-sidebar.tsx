@@ -34,7 +34,7 @@ export function MobileSidebar() {
             {t("nav.dashboard")}
           </SheetTitle>
         </SheetHeader>
-        <nav className="flex-1 space-y-4 overflow-y-auto p-3" aria-label={t("nav.mobileNav")}>
+        <nav className="space-y-4 overflow-y-auto p-3" aria-label={t("nav.mobileNav")}>
           {mainNavGroups.map((group, gi) => (
             <div key={gi} className="space-y-1">
               {group.labelKey && (

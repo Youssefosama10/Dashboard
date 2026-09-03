@@ -6,8 +6,6 @@ import {
   ShoppingCart,
   Calendar,
   Kanban,
-  FileText,
-  Table2,
   FileBarChart,
   User,
   Settings,
@@ -35,17 +33,8 @@ export const mainNavGroups: NavGroup[] = [
       { titleKey: "nav.orders", href: "/dashboard/orders", icon: ShoppingCart },
       { titleKey: "nav.calendar", href: "/dashboard/calendar", icon: Calendar },
       { titleKey: "nav.kanban", href: "/dashboard/kanban", icon: Kanban },
+      { titleKey: "nav.reports", href: "/dashboard/reports", icon: FileBarChart },
     ],
-  },
-  {
-    labelKey: "nav.components",
-    items: [
-      { titleKey: "nav.forms", href: "/dashboard/forms", icon: FileText },
-      { titleKey: "nav.tables", href: "/dashboard/tables", icon: Table2 },
-    ],
-  },
-  {
-    items: [{ titleKey: "nav.reports", href: "/dashboard/reports", icon: FileBarChart }],
   },
 ];
 
