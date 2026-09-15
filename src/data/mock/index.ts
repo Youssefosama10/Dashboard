@@ -87,7 +87,7 @@ export const activities: Activity[] = [
   { id: "1", user: "Sarah Chen", action: "created order", target: "ORD-10452", timestamp: new Date(Date.now() - 300000).toISOString() },
   { id: "2", user: "Mike Johnson", action: "updated product", target: "Wireless Pro Headphones", timestamp: new Date(Date.now() - 900000).toISOString() },
   { id: "3", user: "Emma Wilson", action: "added customer", target: "David Park", timestamp: new Date(Date.now() - 1800000).toISOString() },
-  { id: "4", user: "Alex Morgan", action: "exported report", target: "Revenue Q3", timestamp: new Date(Date.now() - 3600000).toISOString() },
+  { id: "4", user: "Youssef Osama", action: "exported report", target: "Revenue Q3", timestamp: new Date(Date.now() - 3600000).toISOString() },
   { id: "5", user: "Lisa Brown", action: "shipped order", target: "ORD-10448", timestamp: new Date(Date.now() - 7200000).toISOString() },
   { id: "6", user: "Tom Davis", action: "updated settings", target: "Notifications", timestamp: new Date(Date.now() - 14400000).toISOString() },
 ];
@@ -125,8 +125,8 @@ export const messages: Message[] = [
 
 export const userProfile: UserProfile = {
   id: "user-1",
-  name: "Alex Morgan",
-  email: "alex.morgan@company.com",
+  name: "Youssef Osama",
+  email: "youssef.osama@gmail.com",
   phone: "+1 (555) 123-4567",
   bio: "Product manager and dashboard enthusiast. Building tools that help teams work smarter.",
   role: "Administrator",

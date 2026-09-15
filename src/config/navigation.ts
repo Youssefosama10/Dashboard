@@ -49,8 +49,8 @@ export const allNavItems: NavItem[] = [
 ];
 
 export const currentUser = {
-  name: "Alex Morgan",
-  email: "alex.morgan@company.com",
+  name: "Youssef Osama",
+  email: "youssef.osama@gmail.com",
   avatar: "",
   role: "Administrator",
 };

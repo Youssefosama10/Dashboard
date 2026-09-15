@@ -177,7 +177,7 @@ export function KanbanPage() {
       priority: "medium",
       labels: [],
       dueDate: new Date().toISOString().split("T")[0],
-      assignee: "Alex Morgan",
+      assignee: "Youssef Osama",
       column,
     });
     setIsNew(true);
